@@ -1,0 +1,22 @@
+# cspell:ignore dtechorg dte glocal kythera cog cog253 ksm orchestrator eos
+schema: dtechorg.echo-kythera.repo-binding/v1
+organization: dtechorg
+repository: eos
+enterprise_plane: dte-avatar
+repository_class: upstream_fork
+coordinator_hub: dtechorg/dtechorg-app
+gear_signature: '3-12-36-252+1'
+division_id: div2-subsystem
+glocal_scale: glocal
+ksm_phase: 8
+ksm_step: create
+ksm_barrier: B8_CANDIDATE_PACKAGE
+ksm_serial_owner: integration-director
+cog253_category_id: cat08
+cog253_sequence_ids: [seq24, seq25]
+orchestrated_pattern_count: 20
+individual_capstone_id: cog253
+individuation_digest: sha256:5c3f9d28e119f09542755c9e37a0d9c427c5c8982e41926d111b0bcac0c78591
+authority: none
+effect_ceiling: read_only
+recurrence: external_scheduler_with_fresh_b1_only
